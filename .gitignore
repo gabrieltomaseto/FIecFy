@@ -6,3 +6,10 @@
 !/backend/storage/framework/views/.gitignore
 /backend/storage/framework/testing/*
 !/backend/storage/framework/testing/.gitignore
+**/node_modules/
+**/vendor/
+**/dist/
+**/.env
+**/.env.*
+!**/.env.example
+/backend/public/storage/
